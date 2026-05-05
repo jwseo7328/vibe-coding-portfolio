@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio Landing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./script.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">본문으로 바로가기</a>
+
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a class="brand" href="#">
+          <span class="brand__mark">P</span>
+          <span class="brand__name">Porto</span>
+        </a>
+
+        <nav class="nav" aria-label="주요 메뉴">
+          <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+            <span class="sr-only">메뉴 열기</span>
+            <span class="nav__bars" aria-hidden="true"></span>
+          </button>
+
+          <ul id="navMenu" class="nav__menu">
+            <li><a class="nav__link" href="#services">Services</a></li>
+            <li><a class="nav__link" href="#works">Works</a></li>
+            <li><a class="nav__link" href="#about">About</a></li>
+            <li><a class="nav__link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="kicker">PORTFOLIO</p>
+            <h1 class="hero__title">hello world의 세계는 어려워 ㅠㅠ</h1>
+            <p class="hero__lead">
+              멋진 인터랙션과 깔끔한 UI로 제품 경험을 개선합니다. 데스크톱과 모바일 모두에서 자연스럽게
+              동작하는 반응형 페이지를 제작합니다.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#contact">Get in touch</a>
+              <a class="btn btn--ghost" href="#works">View works</a>
+            </div>
+
+            <div class="hero__meta">
+              <div class="stat">
+                <div class="stat__value">8+</div>
+                <div class="stat__label">Years exp.</div>
+              </div>
+              <div class="stat">
+                <div class="stat__value">120</div>
+                <div class="stat__label">Projects</div>
+              </div>
+              <div class="stat">
+                <div class="stat__value">24/7</div>
+                <div class="stat__label">Support</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="container section__grid">
+          <div class="section__cards">
+            <article class="card">
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M7 10.5V7.5a5 5 0 0 1 10 0v3"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M6.5 10.5h11A2.5 2.5 0 0 1 20 13v6a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 19v-6a2.5 2.5 0 0 1 2.5-2.5Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="card__title">User Testing</h3>
+              <p class="card__text">짧은 사이클로 가설을 검증하고, 개선 포인트를 빠르게 반영합니다.</p>
+            </article>
+
+            <article class="card card--raised">
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 2.75 20 7v10l-8 4.25L4 17V7l8-4.25Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M12 22V12.5"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M20 7 12 11.5 4 7"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="card__title">Visual Design</h3>
+              <p class="card__text">브랜드 톤을 살린 타이포/컬러 시스템으로 완성도를 올립니다.</p>
+            </article>
+
+            <article class="card">
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M7 3.5h10A2.5 2.5 0 0 1 19.5 6v12A2.5 2.5 0 0 1 17 20.5H7A2.5 2.5 0 0 1 4.5 18V6A2.5 2.5 0 0 1 7 3.5Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M8 7h8"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M8 11h6"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M8 15h7"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="card__title">Prototyping</h3>
+              <p class="card__text">핵심 플로우를 프로토타입으로 구현해 팀 커뮤니케이션 비용을 줄입니다.</p>
+            </article>
+
+            <article class="card">
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M6 19h12"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M7.5 17.5 16.8 8.2a2.2 2.2 0 0 0 0-3.1l-.4-.4a2.2 2.2 0 0 0-3.1 0L4 14v4h4l-.5-.5Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="card__title">Copywriting</h3>
+              <p class="card__text">짧고 명확한 문장으로 버튼/헤더/설명 문구의 전환을 높입니다.</p>
+            </article>
+          </div>
+
+          <div class="section__copy">
+            <p class="kicker">WHAT I DO</p>
+            <h2 class="section__title">Better design,<br />better experiences</h2>
+            <p class="section__lead">
+              사용자 관점에서 핵심 가치가 더 또렷하게 보이도록 정보 구조를 다듬고, 반응형 레이아웃으로 어디서든
+              편하게 사용할 수 있게 만듭니다.
+            </p>
+            <a class="btn btn--primary" href="#services">Explore services</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="works" class="section section--alt">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Selected works</h2>
+            <p class="section__lead">작은 데모 섹션입니다. 카드 클릭 시 간단한 토스트가 뜹니다.</p>
+          </div>
+          <div class="works">
+            <button class="work" type="button" data-toast="Mobile banking UI 개선 케이스">
+              <span class="work__tag">UI</span>
+              <span class="work__title">Banking App</span>
+              <span class="work__meta">Design system · Responsive</span>
+            </button>
+            <button class="work" type="button" data-toast="커머스 전환율 개선 케이스">
+              <span class="work__tag">UX</span>
+              <span class="work__title">Commerce</span>
+              <span class="work__meta">A/B test · Checkout flow</span>
+            </button>
+            <button class="work" type="button" data-toast="랜딩 페이지 제작 케이스">
+              <span class="work__tag">Web</span>
+              <span class="work__title">Landing</span>
+              <span class="work__meta">HTML/CSS/JS · Motion</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container about">
+          <div class="about__box">
+            <h2 class="section__title">About</h2>
+            <p class="section__lead">
+              이 데모는 요청하신 이미지 레이아웃을 기준으로 만든 반응형 템플릿입니다. 실제 이름/텍스트/이미지는
+              자유롭게 바꿔 쓰시면 됩니다.
+            </p>
+          </div>
+          <div class="about__box about__box--accent">
+            <h3 class="about__title">Tech</h3>
+            <ul class="pill-list">
+              <li class="pill">HTML</li>
+              <li class="pill">CSS Grid</li>
+              <li class="pill">Flex</li>
+              <li class="pill">JS</li>
+              <li class="pill">A11y</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section--alt">
+        <div class="container contact">
+          <div>
+            <h2 class="section__title">Let’s build something</h2>
+            <p class="section__lead">버튼을 누르면 예시로 이메일이 복사됩니다.</p>
+          </div>
+          <button class="btn btn--primary" type="button" id="copyEmail" data-email="hello@example.com">
+            Copy email
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p class="footer__text">© <span id="year"></span> Porto. All rights reserved.</p>
+        <a class="footer__link" href="#main">Back to top</a>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>
